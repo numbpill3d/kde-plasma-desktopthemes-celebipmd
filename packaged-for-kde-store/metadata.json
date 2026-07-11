@@ -1,0 +1,11 @@
+{
+  "name": "CelebiPMD",
+  "license": "GPL-3.0-or-later",
+  "version": "1.0",
+  "author": "deadgirl",
+  "description": "CelebiPMD theme for KDE Plasma",
+  "website": "",
+  "source": "",
+  "type": "plasma-theme",
+  "kde-store-category": "124"
+}
